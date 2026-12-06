@@ -308,6 +308,6 @@ This repo is the first of three production-ML portfolio pieces I'm shipping in 2
 ## Contact
 
 **Deepak**
-deepakjangir0702@gmail.com
+[GitHub](https://github.com/deepakhere0) · deepakjangir0702@gmail.com
 
 This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
