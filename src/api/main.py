@@ -25,7 +25,7 @@ from typing import AsyncIterator
 import yaml
 from fastapi import FastAPI, HTTPException, status
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import JSONResponse
+from fastapi.responses import FileResponse, JSONResponse
 
 from src.api.predict import FraudScorer
 from src.api.schemas import (
@@ -135,6 +135,11 @@ app.add_middleware(
 # ---------------------------------------------------------------------------
 # Routes
 # ---------------------------------------------------------------------------
+@app.get("/", include_in_schema=False)
+async def serve_ui() -> FileResponse:
+    return FileResponse(PROJECT_ROOT / "ui.html")
+
+
 @app.get("/health", response_model=HealthResponse, tags=["ops"])
 async def health() -> HealthResponse:
     """
