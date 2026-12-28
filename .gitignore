@@ -12,6 +12,7 @@ data/external/*
 *.feather
 *.pkl
 *.joblib
+!models/xgboost_best.pkl
 
 # Allow sample data for tests
 !tests/fixtures/*.csv
