@@ -337,7 +337,7 @@ async function submitPrediction(){
   document.getElementById('result-idle').style.display='none';
   document.getElementById('result-content').style.display='none';
   try{
-    const res=await fetch('http://localhost:8000/predict',{
+    const res=await fetch('https://ml-fraud-detection-pipeline.onrender.com/predict',{
       method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)
     });
     if(!res.ok)throw new Error(`API error ${res.status}`);
